@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Satisfy&display=swap');
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+.drink {
+  background-color: rgb(255, 250, 233);
+  display: flex;
+  padding: 15px 15px 15px 15px;
+  font-size: 40px;
+  font-family: "Satisfy";
+  border: 2px rgba(0, 0, 0, 0.25) solid;
+  margin: auto;
+  margin-bottom: 20px;
+  border-radius: 5px;
+  width: clamp(600px, 60vw, 800px);
+}
+
+.App {
+  background: linear-gradient(rgb(255, 250, 233), #fff4c3);
+}
+
+.drink-text {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.drink-name {
+  text-align: center;
+}
+
+.drink-image {
+  border-radius: 10px;
+  
+}
+
+.ingredient {
+  background-color: rgb(255, 250, 233);
+  font-size: 32px;
+  font-family: Satisfy;
+  display:flex;
+  justify-content: space-between;
+  padding-left: 10px;
+}
+
+.temp {
+  background-color: green;
+}
+
+.ingredientList {
+  max-height: 200px;
+  overflow: auto;
+  z-index: 1;
+  background-color: white;
+  width: 250px;
+  border-radius: 5px 0px;
+  margin: auto;
+}
+
+.ingredientChoice {
+  font-size: 18px;
+  font-family: roboto;
+}
+
+.page {
+  display: flex;
+}
+
+.addedIngredients {
+  width: 400px;
+  height: 85vh;
+  flex-grow: 1;
+}
+
+.addedIngredientsList {
+  border-radius: 10px;
+  border: rgba(0, 0, 0, 0.25) 2px solid;
+  max-height: 76vh;
+  width: clamp(300px, 33vw, 400px);
+  overflow: auto;
+  scrollbar-width: none;
+  margin: auto;
+}
+
+.recipes {
+  flex-grow: 2;
+  height: 85vh;
+  overflow-y: auto;
+}
+
+.recipe-ingredient {
+  padding-left: 25px;
+  font-size: 34px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.X {
+  margin-right: 20px;
+  border: black 2px solid; 
+  background: white;
+  border-radius: 5px;
+  width: 30px;
+  height: 40px;
+  font-weight: 900;
+  font-size: x-large;
+}
+
+.X:hover {
+  color: red;
+}
+
+input {
+  height: 5vh;
+  font-size: 20px;
+  border-radius: 10px;
+  width: 250px;
+  display: block;
+  margin: auto;
+}
+
+.recipesLabel, .ingredientsLabel, h1 {
+  text-align: center;
+  font-family: satisfy;
+  font-size: 40px
+}
+
+h1 {
+  height: 6vh;
+}
+
+.ingredientInput {
+  height: 9vh;
+  position: relative;
+}
